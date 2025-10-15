@@ -1,0 +1,1 @@
+Python + Pytest + Playwright project
